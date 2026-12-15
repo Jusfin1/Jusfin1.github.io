@@ -1,0 +1,18 @@
+Simply Supported Beam Analysis Results
+
+Units: E (psi), I (in^4), Load (lb/in or lb), L (in)
+Displacement (in), Shear (lb), Moment (lb-in), Stress (psi)
+
+Case 1 (UDL): E=2.9e+07, I=4.5, Load=2000, L=10, Displacement=0.001996, Shear=1e+04, Moment=2.5e+04, Stress=1667, Break=No
+Case 2 (UDL): E=2.9e+07, I=12.57, Load=0.1, L=5000, Displacement=2233, Shear=250, Moment=3.125e+05, Stress=19.89, Break=No
+Warning: Unrealistic beam displacement.
+Case 3 (UDL): E=2.6e+07, I=11, Load=1.2, L=36, Displacement=9.176e-05, Shear=21.6, Moment=194.4, Stress=1.8, Break=No
+Case 4 (Center Point): E=1.1e+06, I=34.72, Load=1, L=234, Displacement=0.006989, Shear=0.5, Moment=58.5, Stress=0.02, Break=No
+Case 5 (Off-Center Point): E=2.9e+07, I=4.5, Load=17, L=100, Displacement=0.001896, Shear=12.75, Moment=318.8, Stress=2.125, Break=No
+Case 6 (Center Point): E=1.6e+07, I=3.333, Load=99, L=15, Displacement=0.0001305, Shear=49.5, Moment=371.2, Stress=4.95, Break=No
+Case 7 (UDL): E=1.6e+07, I=3.976, Load=60, L=45, Displacement=0.05036, Shear=1350, Moment=1.519e+04, Stress=191, Break=No
+Case 8 - Error: Young's Modulus must be positive.
+Case 9 (UDL): E=1.1e+06, I=34.72, Load=5, L=234, Displacement=5.111, Shear=585, Moment=3.422e+04, Stress=23.4, Break=No
+Case 10 (UDL): E=2.9e+07, I=4.5, Load=0.5, L=4000, Displacement=1.277e+04, Shear=1000, Moment=1e+06, Stress=166.7, Break=No
+Warning: Unrealistic beam displacement.
+Case 11 (Center Point): E=2.9e+07, I=51.05, Load=50, L=6000, Displacement=152, Shear=25, Moment=7.5e+04, Stress=1.592, Break=No
