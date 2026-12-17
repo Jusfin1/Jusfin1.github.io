@@ -261,6 +261,36 @@
       pre code { font-size: 12.5px; }
       .facts { padding: 4px 20px; }
     }
+
+    /* ---------- Residential house renovation (Personal Work) ---------- */
+    .reno-role { margin-top: 22px; font-size: 18px; color: var(--text); }
+    .reno-role b { font-weight: 600; }
+    .reno-role span { color: var(--muted); }
+    .reno-list { list-style: none; margin-top: 14px; }
+    .reno-list li { position: relative; padding-left: 22px; margin-top: 10px; font-size: 18px; line-height: 1.6; color: var(--muted); }
+    .reno-list li::before { content: ""; position: absolute; left: 2px; top: 0.65em; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+    .status { display: inline-flex; align-items: center; gap: 8px; margin-top: 22px; padding: 6px 14px; border-radius: 980px;
+      font-size: 13px; font-weight: 600; color: var(--accent); background: #fff; box-shadow: inset 0 0 0 1px var(--accent); }
+    .status::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+    .ba-list { display: grid; gap: 64px; margin-top: 56px; }
+    .ba h3 { margin: 0 0 16px; font-size: 22px; }
+    .ba-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start; }
+    .ba-pair figure, .ba-extra figure { margin: 0; }
+    .ba-frame { position: relative; border-radius: var(--radius); overflow: hidden; background: var(--media);
+      box-shadow: 0 24px 48px -24px rgba(0,0,0,0.3), 0 0 0 1px rgba(0,0,0,0.04); }
+    .ba-frame img { width: 100%; height: auto; }
+    .ba-label { position: absolute; top: 12px; left: 12px; padding: 4px 12px; border-radius: 980px;
+      background: rgba(255,255,255,0.92); font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text); }
+    .ba-label.after { background: var(--accent); color: #fff; }
+    .ba-extra { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 24px; }
+    .ba-extra .ba-frame { max-width: 100%; }
+    .ba-extra figcaption { margin-top: 10px; color: var(--muted); font-size: 14px; text-align: center; }
+    @media (max-width: 640px) {
+      .ba-list { gap: 48px; margin-top: 36px; }
+      .ba-pair, .ba-extra { gap: 12px; }
+      .ba h3 { font-size: 19px; }
+      .reno-list li, .reno-role { font-size: 16px; }
+    }
   </style>
 </head>
 <body>
@@ -287,6 +317,7 @@
         <p class="lead fade d3">Things I've built on my own and for class, with photos, videos, documents, and spreadsheets.</p>
         <p class="hero-actions fade d4">
           <a class="btn" href="#school">School Work</a>
+          <a class="btn-ghost" href="#personal">Personal Work</a>
         </p>
       </div>
     </section>
@@ -516,6 +547,101 @@ M = zeros(size(x));
           <li><a href="images/ssb-flowchart.svg" target="_blank" rel="noopener">ssb-flowchart.svg <span>Program flowchart</span></a></li>
         </ul>
         <p class="dl-all"><a class="btn" href="files/ssb-matlab-project.zip" download>Download everything (.zip)</a></p>
+      </div>
+    </section>
+
+    <!-- ===================== PERSONAL WORK ===================== -->
+    <section class="group alt section" id="personal" style="padding-bottom:0;">
+      <div class="container">
+        <p class="eyebrow">Personal</p>
+        <h2>Personal Work</h2>
+      </div>
+    </section>
+
+    <!-- ---------- RESIDENTIAL HOUSE RENOVATION (Woodpecker Builders) ---------- -->
+    <section class="section alt" id="renovation">
+      <div class="container split-grid wide">
+        <div class="text">
+          <p class="eyebrow">Woodpecker Builders · West Jefferson, OH</p>
+          <h2 class="proj">Residential House Renovation (ongoing)</h2>
+          <p class="reno-role"><b>Construction Apprentice</b> <span>— Aug 2026 – Present</span></p>
+          <ul class="reno-list">
+            <li>Install residential vinyl flooring, cement board skirting, interior trim, and electrical outlets.</li>
+            <li>Collaborate with lead contractors to prep job sites, stage materials, and maintain daily project timelines</li>
+          </ul>
+          <p><span class="status">In progress</span></p>
+          <div class="accent-rule"></div>
+          <div class="chips">
+            <span class="chip hot">Ongoing</span>
+            <span class="chip">Vinyl flooring</span>
+            <span class="chip">Cement board skirting</span>
+            <span class="chip">Interior trim</span>
+            <span class="chip">Electrical outlets</span>
+          </div>
+        </div>
+        <dl class="facts media-col">
+          <div><dt>Company</dt><dd>Woodpecker Builders</dd></div>
+          <div><dt>Location</dt><dd>West Jefferson, OH</dd></div>
+          <div><dt>Role</dt><dd>Construction Apprentice</dd></div>
+          <div><dt>Dates</dt><dd>Aug 2026 – Present</dd></div>
+          <div><dt>Type</dt><dd>Residential house remodeling</dd></div>
+          <div><dt>Status</dt><dd>Ongoing</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section light" id="renovation-photos">
+      <div class="container">
+        <div class="text">
+          <p class="eyebrow">Before &amp; after</p>
+          <h2 class="proj">The renovation, room by room.</h2>
+          <p class="body">Photos from around the house showing each space before the work started and how it looks now.</p>
+        </div>
+        <div class="ba-list">
+        <div class="ba">
+          <h3>Hallway</h3>
+          <div class="ba-pair">
+            <figure><div class="ba-frame"><img src="images/renovation/1-before.jpg" alt="The hallway before renovation, with carpet and green textured walls" loading="lazy"><span class="ba-label">Before</span></div></figure>
+            <figure><div class="ba-frame"><img src="images/renovation/1-after.jpg" alt="The hallway after renovation, with vinyl plank flooring and freshly painted walls" loading="lazy"><span class="ba-label after">After</span></div></figure>
+          </div>
+        </div>
+        <div class="ba">
+          <h3>Living room</h3>
+          <div class="ba-pair">
+            <figure><div class="ba-frame"><img src="images/renovation/2-before.jpg" alt="The living room before renovation, with carpet" loading="lazy"><span class="ba-label">Before</span></div></figure>
+            <figure><div class="ba-frame"><img src="images/renovation/2-after.jpg" alt="The living room after renovation, with vinyl plank flooring, new furniture, and a Christmas tree" loading="lazy"><span class="ba-label after">After</span></div></figure>
+          </div>
+        </div>
+        <div class="ba">
+          <h3>Bathroom shower</h3>
+          <div class="ba-pair">
+            <figure><div class="ba-frame"><img src="images/renovation/3-before.jpg" alt="The bathroom shower before renovation, down to the framing and insulation" loading="lazy"><span class="ba-label">Before</span></div></figure>
+            <figure><div class="ba-frame"><img src="images/renovation/3-after.jpg" alt="The bathroom shower after renovation, finished with marble-look tile and a glass panel" loading="lazy"><span class="ba-label after">After</span></div></figure>
+          </div>
+          <div class="ba-extra">
+            <div></div>
+            <figure><div class="ba-frame"><img src="images/renovation/3_5-after.jpg" alt="Another view of the finished marble-look shower" loading="lazy"><span class="ba-label after">After</span></div><figcaption>Another view of the finished marble-look shower.</figcaption></figure>
+          </div>
+        </div>
+        <div class="ba">
+          <h3>Kitchen</h3>
+          <div class="ba-pair">
+            <figure><div class="ba-frame"><img src="images/renovation/4-before.jpg" alt="The kitchen before renovation, with the island opened up and work in progress" loading="lazy"><span class="ba-label">Before</span></div></figure>
+            <figure><div class="ba-frame"><img src="images/renovation/4-after.jpg" alt="The kitchen after renovation, with new cabinets, an island with seating, and vinyl plank flooring" loading="lazy"><span class="ba-label after">After</span></div></figure>
+          </div>
+        </div>
+        <div class="ba">
+          <h3>Exterior skirting</h3>
+          <div class="ba-pair">
+            <figure><div class="ba-frame"><img src="images/renovation/5-before.jpg" alt="The outside of the house before renovation, with the skirting open under the siding" loading="lazy"><span class="ba-label">Before</span></div></figure>
+            <figure><div class="ba-frame"><img src="images/renovation/5-after.jpg" alt="The outside of the house after renovation, with new cement board skirting installed" loading="lazy"><span class="ba-label after">After</span></div></figure>
+          </div>
+          <div class="ba-extra">
+            <div></div>
+            <figure><div class="ba-frame"><img src="images/renovation/5_5-after.jpg" alt="Another view of the finished skirting, on a different side of the house" loading="lazy"><span class="ba-label after">After</span></div><figcaption>Another view of the finished skirting, on a different side of the house.</figcaption></figure>
+          </div>
+        </div>
+        </div>
       </div>
     </section>
 
